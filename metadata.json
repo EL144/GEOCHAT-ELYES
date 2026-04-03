@@ -1,0 +1,5 @@
+{
+  "name": "GeoChat: AI Map Assistant",
+  "description": "An interactive chatbot that uses real-time Google Maps data to provide location-specific insights, recommendations, and navigation links.",
+  "requestFramePermissions": ["geolocation"]
+}
